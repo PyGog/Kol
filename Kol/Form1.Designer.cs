@@ -102,7 +102,7 @@
             // 
             // buttonDelete
             // 
-            buttonDelete.Location = new Point(570, 138);
+            buttonDelete.Location = new Point(589, 229);
             buttonDelete.Name = "buttonDelete";
             buttonDelete.Size = new Size(148, 29);
             buttonDelete.TabIndex = 6;
